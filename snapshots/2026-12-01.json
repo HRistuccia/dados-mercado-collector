@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01T10:10:13Z",
+  "acoes": {
+    "BBAS3": {
+      "preco": 16.68,
+      "var_dia_pct": -1.3
+    },
+    "PETR4": {
+      "preco": 41.83,
+      "var_dia_pct": -0.74
+    },
+    "MOVI3": {
+      "preco": 8.06,
+      "var_dia_pct": 6.47
+    },
+    "AXIA3": {
+      "preco": 50.97,
+      "var_dia_pct": 0.59
+    },
+    "BBSE3": {
+      "preco": 38.16,
+      "var_dia_pct": 2.2
+    },
+    "VALE3": {
+      "preco": 57.6,
+      "var_dia_pct": 0.72
+    },
+    "LFTB11": {
+      "preco": 129.8,
+      "var_dia_pct": 0.08
+    }
+  },
+  "cdi_dia": 0.050788,
+  "cdi_data_ref": "27/11/2026",
+  "tesouro": {},
+  "curva": {
+    "nominal": {},
+    "real": {}
+  },
+  "status": {
+    "fontes": {
+      "acoes": {
+        "fonte": "brapi.dev",
+        "ok": true,
+        "erro": null
+      },
+      "cdi": {
+        "fonte": "BCB SGS 12",
+        "ok": true,
+        "erro": null
+      },
+      "tesouro": {
+        "fonte": "Tesouro Transparente",
+        "ok": false,
+        "erro": "Tesouro Transparente falhou: <urlopen error [Errno 104] Connection reset by peer>"
+      },
+      "curva": {
+        "fonte": "derivada do Tesouro",
+        "ok": false,
+        "erro": "sem taxas de titulos"
+      }
+    }
+  }
+}
