@@ -1,0 +1,148 @@
+{
+  "data": "2026-12-18",
+  "gerado_em": "2026-12-18T00:59:26Z",
+  "acoes": {
+    "BBAS3": {
+      "preco": 15.17,
+      "var_dia_pct": -0.91
+    },
+    "PETR4": {
+      "preco": 40.09,
+      "var_dia_pct": 3.03
+    },
+    "MOVI3": {
+      "preco": 6.09,
+      "var_dia_pct": 4.82
+    },
+    "AXIA3": {
+      "preco": 49.0,
+      "var_dia_pct": 1.77
+    },
+    "BBSE3": {
+      "preco": 35.54,
+      "var_dia_pct": 0.74
+    },
+    "VALE3": {
+      "preco": 55.1,
+      "var_dia_pct": 0.93
+    },
+    "LFTB11": {
+      "preco": 130.63,
+      "var_dia_pct": 0.04
+    }
+  },
+  "cdi_dia": 0.050788,
+  "cdi_data_ref": "16/12/2026",
+  "tesouro": {
+    "LTN_2027": {
+      "nome": "LTN jan/2027",
+      "indexador": "prefixado",
+      "vencimento": "01/01/2027",
+      "data_base": "2026-12-16",
+      "preco": 994.42,
+      "taxa": 13.54
+    },
+    "LTN_2028": {
+      "nome": "LTN jan/2028",
+      "indexador": "prefixado",
+      "vencimento": "01/01/2028",
+      "data_base": "2026-12-16",
+      "preco": 875.11,
+      "taxa": 13.57
+    },
+    "LTN_2029": {
+      "nome": "LTN jan/2029",
+      "indexador": "prefixado",
+      "vencimento": "01/01/2029",
+      "data_base": "2026-12-16",
+      "preco": 769.39,
+      "taxa": 13.71
+    },
+    "LTN_2032": {
+      "nome": "LTN jan/2032",
+      "indexador": "prefixado",
+      "vencimento": "01/01/2032",
+      "data_base": "2026-12-16",
+      "preco": 511.99,
+      "taxa": 14.17
+    },
+    "NTNB_2029": {
+      "nome": "NTNB PRINC mai/2029",
+      "indexador": "ipca",
+      "vencimento": "15/05/2029",
+      "data_base": "2026-12-16",
+      "preco": 4059.27,
+      "taxa": 7.08
+    },
+    "NTNB_2032": {
+      "nome": "NTNB PRINC ago/2032",
+      "indexador": "ipca",
+      "vencimento": "15/08/2032",
+      "data_base": "2026-12-16",
+      "preco": 3158.71,
+      "taxa": 7.56
+    },
+    "NTNB_2035": {
+      "nome": "NTN-B mai/2035",
+      "indexador": "ipca",
+      "vencimento": "15/05/2035",
+      "data_base": "2026-12-16",
+      "preco": 4373.23,
+      "taxa": 7.48
+    },
+    "NTNB_2079": {
+      "nome": "NTN-B1 dez/2079 (CONFIRMAR RendA+)",
+      "indexador": "ipca",
+      "vencimento": "15/12/2079",
+      "data_base": "2026-12-16",
+      "preco": 251.13,
+      "taxa": 7.22
+    },
+    "LFT_2027": {
+      "nome": "LFT mar/2027",
+      "indexador": "pos",
+      "vencimento": "01/03/2027",
+      "data_base": "2026-12-16",
+      "preco": 20518.72,
+      "taxa": 0.06
+    }
+  },
+  "curva": {
+    "nominal": {
+      "LTN_2027": 13.54,
+      "LTN_2028": 13.57,
+      "LTN_2029": 13.71,
+      "LTN_2032": 14.17
+    },
+    "real": {
+      "NTNB_2029": 7.08,
+      "NTNB_2032": 7.56,
+      "NTNB_2035": 7.48,
+      "NTNB_2079": 7.22
+    }
+  },
+  "status": {
+    "fontes": {
+      "acoes": {
+        "fonte": "brapi.dev",
+        "ok": true,
+        "erro": null
+      },
+      "cdi": {
+        "fonte": "BCB SGS 12",
+        "ok": true,
+        "erro": null
+      },
+      "tesouro": {
+        "fonte": "Tesouro Transparente",
+        "ok": true,
+        "erro": null
+      },
+      "curva": {
+        "fonte": "derivada do Tesouro",
+        "ok": true,
+        "erro": null
+      }
+    }
+  }
+}
