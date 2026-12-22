@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-22",
+  "gerado_em": "2026-12-22T02:53:49Z",
+  "acoes": {
+    "BBAS3": {
+      "preco": 14.93,
+      "var_dia_pct": -1.32
+    },
+    "PETR4": {
+      "preco": 41.57,
+      "var_dia_pct": 2.16
+    },
+    "MOVI3": {
+      "preco": 6.16,
+      "var_dia_pct": 3.53
+    },
+    "AXIA3": {
+      "preco": 49.97,
+      "var_dia_pct": 3.2
+    },
+    "BBSE3": {
+      "preco": 36.0,
+      "var_dia_pct": 0.42
+    },
+    "VALE3": {
+      "preco": 55.75,
+      "var_dia_pct": 1.33
+    },
+    "LFTB11": {
+      "preco": 130.84,
+      "var_dia_pct": 0.07
+    }
+  },
+  "cdi_dia": 0.050788,
+  "cdi_data_ref": "18/12/2026",
+  "tesouro": {},
+  "curva": {
+    "nominal": {},
+    "real": {}
+  },
+  "status": {
+    "fontes": {
+      "acoes": {
+        "fonte": "brapi.dev",
+        "ok": true,
+        "erro": null
+      },
+      "cdi": {
+        "fonte": "BCB SGS 12",
+        "ok": true,
+        "erro": null
+      },
+      "tesouro": {
+        "fonte": "Tesouro Transparente",
+        "ok": false,
+        "erro": "Tesouro Transparente falhou: <urlopen error [Errno 110] Connection timed out>"
+      },
+      "curva": {
+        "fonte": "derivada do Tesouro",
+        "ok": false,
+        "erro": "sem taxas de titulos"
+      }
+    }
+  }
+}
